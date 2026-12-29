@@ -1,0 +1,17 @@
+HTTP/2 200 
+accept-ranges: bytes
+age: 0
+cache-control: public,max-age=0,must-revalidate
+cache-status: "Netlify Edge"; fwd=miss; fwd-status=200; stored
+content-type: text/plain; charset=UTF-8
+date: Tue, 29 Dec 2026 17:03:07 GMT
+etag: "6eb7c4826643e9d607a1a9057b2e65b4-ssl"
+server: Netlify
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-nf-request-id: 01MB1C2WT90ASBFPF27D2Y28RX
+content-length: 74
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hotel.studiomeyer.io/sitemap.xml

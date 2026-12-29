@@ -28,7 +28,7 @@ limited external black-box security assessment.
 - Do not publish credentials, tokens, cookies, or private information.
 - Sanitize sensitive request and response data.
 - Include only evidence relevant to the documented assessment.
-- Do not label an unverified observation as a confirmed vulnerability.
+| EV-03 | robots.txt and Sitemap | EV-03-ROBOTS-TXT.txt, EV-03-REFERENCED-SITEMAP.txt, EV-03-ROBOTS-SITEMAP-ANALYSIS.md | Review of public robots.txt and referenced sitemap endpoint | Potentially outdated or incorrect sitemap reference observed; no confirmed exploitable issue |- Do not label an unverified observation as a confirmed vulnerability.
 - Keep raw output and analysis files paired where applicable.
 - Distinguish completed tests with raw evidence from pending assessment activities. Assessment Evidence Index
 

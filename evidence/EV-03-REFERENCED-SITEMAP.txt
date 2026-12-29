@@ -1,0 +1,14 @@
+HTTP/2 301 
+server: nginx
+date: Tue, 29 Dec 2026 17:05:33 GMT
+content-type: text/html
+content-length: 162
+location: https://studiomeyer.io/de/webdesign
+
+<html>
+<head><title>301 Moved Permanently</title></head>
+<body>
+<center><h1>301 Moved Permanently</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
